@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lungo-coffee",
+    "name": "Lungo Coffee",
+    "type": "coffee",
+    "category": "Hot Coffee",
+    "price": 28000,
+    "priceFormatted": "Rp 28.000",
+    "rating": 4.8,
+    "description": "Espresso ekstraksi panjang dengan aroma karamel lembut dan sentuhan cokelat hitam.",
+    "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  },
+  {
+    "id": "dalgona-coffee",
+    "name": "Dalgona Coffee",
+    "type": "coffee",
+    "category": "Cold Coffee",
+    "price": 32000,
+    "priceFormatted": "Rp 32.000",
+    "rating": 4.7,
+    "description": "Busa kopi whipped creamy di atas susu dingin segar untuk teman fokus siang hari.",
+    "imageUrl": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": true
+  },
+  {
+    "id": "iced-caramel-latte",
+    "name": "Iced Caramel Latte",
+    "type": "coffee",
+    "category": "Cold Coffee",
+    "price": 35000,
+    "priceFormatted": "Rp 35.000",
+    "rating": 4.9,
+    "description": "Double shot house blend dipadukan susu segar dan sirup karamel buatan sendiri.",
+    "imageUrl": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  },
+  {
+    "id": "filter-pour-over",
+    "name": "V60 Single Origin",
+    "type": "coffee",
+    "category": "Cup Coffee",
+    "price": 30000,
+    "priceFormatted": "Rp 30.000",
+    "rating": 4.8,
+    "description": "Seduhan manual biji Arabika Gayo dengan karakter floral bersih dan aftertaste manis.",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  },
+  {
+    "id": "tiramisu-classic",
+    "name": "Classic Tiramisu",
+    "type": "dessert",
+    "category": "Dessert",
+    "price": 34000,
+    "priceFormatted": "Rp 34.000",
+    "rating": 4.9,
+    "description": "Lapisan ladyfinger direndam espresso dengan krim mascarpone lembut dan bubuk kakao.",
+    "imageUrl": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  },
+  {
+    "id": "butter-croissant",
+    "name": "Almond Croissant",
+    "type": "dessert",
+    "category": "Dessert",
+    "price": 26000,
+    "priceFormatted": "Rp 26.000",
+    "rating": 4.7,
+    "description": "Pastry renyah berlapis mentega Prancis dengan isian krim almond panggang.",
+    "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  },
+  {
+    "id": "burnt-cheesecake",
+    "name": "Basque Cheesecake",
+    "type": "dessert",
+    "category": "Dessert",
+    "price": 38000,
+    "priceFormatted": "Rp 38.000",
+    "rating": 4.9,
+    "description": "Cheesecake panggang karamelisasi di luar dengan tekstur lumer lembut di dalam.",
+    "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  },
+  {
+    "id": "choco-lava-cake",
+    "name": "Dark Choco Brownie",
+    "type": "dessert",
+    "category": "Dessert",
+    "price": 25000,
+    "priceFormatted": "Rp 25.000",
+    "rating": 4.6,
+    "description": "Fudgy brownie cokelat hitam 70% yang pas disantap hangat bersama kopi hitam.",
+    "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
+    "isBookmarked": false
+  }
+]

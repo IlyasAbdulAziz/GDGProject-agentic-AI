@@ -1,0 +1,23 @@
+[
+  {
+    "id": "t-1",
+    "name": "Alya Rahmawati",
+    "role": "Mahasiswa Teknik Informatika",
+    "rating": 5,
+    "quote": "Lungo Coffee dan Almond Croissant di sini selalu jadi penyelamat saat lembur ngerjain proyek kuliah. Rasanya konsisten banget!"
+  },
+  {
+    "id": "t-2",
+    "name": "Dimas Pratama",
+    "role": "UI/UX Designer",
+    "rating": 5,
+    "quote": "Suka banget sama V60 Single Origin-nya. Aroma kopinya bersih, nggak terlalu pahit, dan penyajiannya selalu cepat."
+  },
+  {
+    "id": "t-3",
+    "name": "Nadia Kusuma",
+    "role": "Frontend Developer",
+    "rating": 5,
+    "quote": "Basque Cheesecake dipadukan Iced Caramel Latte adalah kombinasi terbaik. Suasananya hangat dan bikin betah kerja berjam-jam."
+  }
+]
