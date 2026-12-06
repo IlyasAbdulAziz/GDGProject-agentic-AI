@@ -1,1 +1,55 @@
 @import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-espresso-dark: #30261c;
+  --color-ink-black: #000000;
+  --color-coffee-muted: #544a3e;
+  --color-espresso-muted: rgba(48, 38, 28, 0.7);
+  --color-espresso-border: rgba(48, 38, 28, 0.1);
+  --color-roast-deep: #2a0000;
+  --color-cream-strip: #e2d9c8;
+  --color-cream-border: #e2d9c8;
+  --color-cream-card: rgba(226, 217, 200, 0.4);
+  --color-cream-surface: rgba(226, 217, 200, 0.2);
+  --color-surface-ivory: #f1f0ee;
+  --color-surface-placeholder: #d9d9d9;
+  --color-surface-white: #ffffff;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-accent: "Reggae One", Georgia, serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --font-ui: "Poppins", system-ui, sans-serif;
+
+  --text-hero: 4.5rem;
+  --text-hero--line-height: 5.125rem;
+  --text-promo-title: 2.5rem;
+  --text-promo-title--line-height: 3.125rem;
+  --text-card-title: 2.375rem;
+  --text-section-title: 2rem;
+  --text-brand: 2rem;
+  --text-footer-heading: 1.5rem;
+  --text-eyebrow: 1.25rem;
+  --text-body-lg: 1.25rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-price: 1.25rem;
+  --text-price--line-height: 1.875rem;
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.625rem;
+  --text-ui-base: 1rem;
+  --text-cta-sm: 0.875rem;
+  --text-quote: 0.75rem;
+  --text-quote--line-height: 1.25rem;
+
+  --tracking-eyebrow: 0.2em;
+  --tracking-section: 0.04em;
+
+  /* Shape & Elevation */
+  --radius-pill: 100px;
+  --radius-card: 18px;
+  --radius-media: 12px;
+  --radius-button: 8px;
+
+  --shadow-card: none;
+}
