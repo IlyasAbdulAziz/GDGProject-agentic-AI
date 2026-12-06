@@ -7,7 +7,7 @@ import TestimonialsSection from '../components/sections/TestimonialsSection';
 import NewsletterSection from '../components/sections/NewsletterSection';
 import Footer from '../components/sections/Footer';
 
-export default function HomePage({ onNavigate }) {
+export default function HomePage({ onNavigate, onSelectProduct }) {
   const [selectedCategory, setSelectedCategory] = useState('');
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -39,6 +39,7 @@ export default function HomePage({ onNavigate }) {
             selectedCategory={selectedCategory}
             searchQuery={searchQuery}
             onResetFilters={handleResetFilters}
+            onSelectProduct={onSelectProduct}
           />
 
           <CatalogSection
@@ -48,6 +49,7 @@ export default function HomePage({ onNavigate }) {
             selectedCategory={selectedCategory}
             searchQuery={searchQuery}
             onResetFilters={handleResetFilters}
+            onSelectProduct={onSelectProduct}
           />
         </div>
 

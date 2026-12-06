@@ -23,9 +23,9 @@ const FOOTER_COLUMNS = [
   {
     heading: 'ABOUT US',
     links: [
-      { label: 'Find a location', page: 'home', hash: '#testimonials' },
-      { label: 'About us', page: 'home', hash: '#hero' },
-      { label: 'Our story', page: 'home', hash: '#promo' },
+      { label: 'Find a location', page: 'story', hash: '#/story' },
+      { label: 'About us', page: 'story', hash: '#/story' },
+      { label: 'Our story', page: 'story', hash: '#/story' },
     ],
   },
   {

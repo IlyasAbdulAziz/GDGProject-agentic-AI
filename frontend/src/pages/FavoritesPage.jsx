@@ -11,7 +11,7 @@ const TYPE_FILTERS = [
   { id: 'dessert', label: 'Dessert' },
 ];
 
-export default function FavoritesPage({ onNavigate }) {
+export default function FavoritesPage({ onNavigate, onSelectProduct }) {
   const [selectedType, setSelectedType] = useState('');
   const [searchQuery, setSearchQuery] = useState('');
   const {
@@ -123,6 +123,7 @@ export default function FavoritesPage({ onNavigate }) {
                   key={product.id}
                   product={product}
                   onToggleBookmark={handleToggleBookmark}
+                  onSelectProduct={onSelectProduct}
                   isBookmarking={Boolean(pendingIds[product.id])}
                 />
               ))}

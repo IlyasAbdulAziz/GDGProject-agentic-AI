@@ -9,6 +9,7 @@ export default function CatalogSection({
   selectedCategory,
   searchQuery,
   onResetFilters,
+  onSelectProduct,
 }) {
   const {
     products,
@@ -86,6 +87,7 @@ export default function CatalogSection({
               key={product.id}
               product={product}
               onToggleBookmark={handleToggleBookmark}
+              onSelectProduct={onSelectProduct}
               isBookmarking={Boolean(pendingIds[product.id])}
             />
           ))}

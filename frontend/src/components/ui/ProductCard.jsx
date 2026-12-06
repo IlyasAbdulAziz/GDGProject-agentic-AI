@@ -3,6 +3,7 @@ import heartOutlineIcon from '../../assets/icon-heart-outline.svg';
 export default function ProductCard({
   product,
   onToggleBookmark,
+  onSelectProduct,
   isBookmarking = false,
 }) {
   const { id, name, description, priceFormatted, imageUrl, isBookmarked } =
@@ -65,6 +66,7 @@ export default function ProductCard({
           </span>
           <button
             type="button"
+            onClick={() => onSelectProduct?.(id)}
             className="cursor-pointer rounded-button bg-roast-deep px-6 py-2.5 font-ui text-cta-sm font-medium text-surface-white transition-opacity hover:opacity-90"
           >
             See Detail
